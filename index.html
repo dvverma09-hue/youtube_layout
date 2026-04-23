@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone Pro</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="left-section">
+            <img class="menu-icon" src="https://cdn-icons-png.flaticon.com/512/8166/8166644.png" alt="menu">
+            <img class="youtube-logo" src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg" alt="logo">
+        </div>
+        
+        <div class="middle-section">
+            <div class="search-container">
+                <input class="search-bar" type="text" placeholder="Search">
+                <button class="search-button">🔍</button>
+            </div>
+        </div>
+
+        <div class="right-section">
+            <div class="user-profile">D</div>
+        </div>
+    </header>
+
+    <nav class="sidebar">
+        <div class="sidebar-link active" id="home-btn">🏠 <span>Home</span></div>
+        <div class="sidebar-link" id="shorts-btn">🎬 <span>Shorts</span></div>
+        <div class="sidebar-link">📺 <span>Subscriptions</span></div>
+        <hr>
+        <div class="sidebar-link">📂 <span>Library</span></div>
+        <div class="sidebar-link">🕒 <span>History</span></div>
+    </nav>
+
+    <div class="main-content">
+        <div class="categories-bar" id="categories-bar">
+            <button class="category active">All</button>
+            <button class="category">Music</button>
+            <button class="category">Gaming</button>
+            <button class="category">Coding</button>
+            <button class="category">Vlogs</button>
+            <button class="category">AI</button>
+            <button class="category">Live</button>
+        </div>
+
+        <section class="video-grid" id="video-container"></section>
+
+        <section class="shorts-container" id="shorts-container" style="display: none;">
+            <div class="shorts-wrapper" id="shorts-wrapper">
+                </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
